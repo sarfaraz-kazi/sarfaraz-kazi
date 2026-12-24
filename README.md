@@ -12,6 +12,16 @@
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
+<p align="center">
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
+  <img src="https://img.shields.io/badge/Node.js-5FA04E?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
+  <img src="https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" />
+  <img src="https://img.shields.io/badge/jQuery-0769AD?style=for-the-badge&logo=jquery&logoColor=white" alt="jQuery" />
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
+</p>
+
 ### Hi, I'm Sarfaraz 👋
 
 I've been building with WordPress for **9+ years**. I write custom plugins and themes, build online communities and stores, and connect WordPress sites with apps through REST APIs.
@@ -39,8 +49,10 @@ I've been building with WordPress for **9+ years**. I write custom plugins and t
 - **WordPress:** custom plugins and themes, Gutenberg blocks, REST API
 - **Community and learning:** BuddyBoss Platform, Theme and App, BuddyPress, LearnDash
 - **Commerce:** WooCommerce, custom payment gateways
-- **Languages and data:** PHP, JavaScript, jQuery, MySQL
-- **Beyond the code:** debugging, performance, technical SEO, server setup, mentoring developers
+- **Core languages and data:** PHP, JavaScript, jQuery, MySQL
+- **Also in my toolkit:** React, Node.js, Angular, Python
+- **Servers and workflow:** Linux, Oracle Cloud, Git, GitHub
+- **Beyond the code:** debugging, performance, technical SEO, mentoring developers
 
 ## 📫 Get in touch
 
