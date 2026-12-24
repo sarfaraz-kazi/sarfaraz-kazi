@@ -1,16 +1,30 @@
-<h1 align="center">Hi, I'm Sarfaraz Kazi 👋</h1>
-
-<h3 align="center">Senior WordPress Developer · Custom Plugins · WooCommerce · REST APIs</h3>
+<p align="center">
+  <img src="./assets/header.svg" alt="Sarfaraz Kazi, Senior WordPress Developer" width="100%" />
+</p>
 
 <p align="center">
   <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" alt="WordPress" />
   <img src="https://img.shields.io/badge/WooCommerce-7F54B3?style=for-the-badge&logo=woocommerce&logoColor=white" alt="WooCommerce" />
+  <img src="https://img.shields.io/badge/BuddyBoss-E7552B?style=for-the-badge" alt="BuddyBoss" />
+  <img src="https://img.shields.io/badge/LearnDash-235AF3?style=for-the-badge" alt="LearnDash" />
   <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" alt="PHP" />
   <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" alt="JavaScript" />
   <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" />
 </p>
 
-I've been building with WordPress for 9+ years. Most of my work is custom plugins: payment flows for WooCommerce, REST APIs, Gutenberg blocks, and features for community and e-learning sites. I also handle what surrounds the code, including technical SEO, performance, and servers.
+### Hi, I'm Sarfaraz 👋
+
+I've been building with WordPress for **9+ years**. I write custom plugins and themes, build online communities and stores, and connect WordPress sites with apps through REST APIs.
+
+## 🔭 Currently working on
+
+**MyGo**: WordPress development for the platform, working alongside its app.
+
+## 💬 BuddyBoss, across the stack
+
+| Plugin | Theme | App |
+| --- | --- | --- |
+| Custom features and extensions for **BuddyBoss Platform** | Customization of the **BuddyBoss Theme** | WordPress-side work with the **BuddyBoss App** |
 
 ## 🚀 Featured projects
 
@@ -25,7 +39,8 @@ I've been building with WordPress for 9+ years. Most of my work is custom plugin
 ## 🛠️ What I work with
 
 - **WordPress:** custom plugins and themes, Gutenberg blocks, REST API
-- **Commerce, community and learning:** WooCommerce, BuddyBoss, BuddyPress, LearnDash
+- **Community and learning:** BuddyBoss Platform, Theme and App, BuddyPress, LearnDash
+- **Commerce:** WooCommerce, custom payment gateways
 - **Languages and data:** PHP, JavaScript, jQuery, MySQL
 - **Beyond the code:** debugging, performance, technical SEO, server setup, mentoring developers
 

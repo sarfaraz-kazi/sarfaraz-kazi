@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 340" role="img" aria-label="Sarfaraz Kazi, Senior WordPress Developer">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0b2233"/>
+      <stop offset="1" stop-color="#14506f"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, "Segoe UI", Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 19px; fill: #d5e3ec; }
+    .k { fill: #7cc7ee; } .s { fill: #ffc46b; } .c { fill: #89a5b6; }
+    .cursor { animation: blink 1.2s steps(1) infinite; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @media (prefers-reduced-motion: reduce) { .cursor { animation: none; } }
+  </style>
+  <rect width="1200" height="340" rx="18" fill="url(#bg)"/>
+  <g class="sans">
+    <text x="60" y="142" font-size="72" font-weight="700" fill="#ffffff">Sarfaraz Kazi</text>
+    <text x="62" y="196" font-size="33" font-weight="600" fill="#ffc46b">Senior WordPress Developer</text>
+    <text x="62" y="246" font-size="26" fill="#d5e3ec">Plugins, communities, stores and APIs</text>
+  </g>
+  <rect x="690" y="50" width="460" height="240" rx="12" fill="#071824" stroke="#2c6482"/>
+  <g class="mono" xml:space="preserve">
+    <text x="716" y="92"><tspan class="c">&lt;?php</tspan></text>
+    <text x="716" y="126"><tspan class="k">add_action</tspan>( <tspan class="s">'init'</tspan>, <tspan class="k">function</tspan> () {</text>
+    <text x="762" y="160"><tspan class="k">build</tspan>( <tspan class="s">'plugins'</tspan> );</text>
+    <text x="762" y="194"><tspan class="k">build</tspan>( <tspan class="s">'communities'</tspan> );</text>
+    <text x="762" y="228"><tspan class="k">build</tspan>( <tspan class="s">'stores'</tspan> );</text>
+    <text x="716" y="262">} );</text>
+  </g>
+  <rect class="cursor" x="770" y="245" width="11" height="22" fill="#ffc46b"/>
+</svg>
