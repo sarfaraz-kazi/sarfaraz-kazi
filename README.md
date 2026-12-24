@@ -18,13 +18,9 @@ I've been building with WordPress for **9+ years**. I write custom plugins and t
 
 ## 🔭 Currently working on
 
-**MyGo**: WordPress development for the platform, working alongside its app.
-
-## 💬 BuddyBoss, across the stack
-
-| Plugin | Theme | App |
+| BuddyBoss Platform | BuddyBoss Theme | BuddyBoss App |
 | --- | --- | --- |
-| Custom features and extensions for **BuddyBoss Platform** | Customization of the **BuddyBoss Theme** | WordPress-side work with the **BuddyBoss App** |
+| Custom features and extensions for the plugin | Theme customization | WordPress-side work for the app |
 
 ## 🚀 Featured projects
 
@@ -35,6 +31,8 @@ I've been building with WordPress for **9+ years**. I write custom plugins and t
 | **[Weather Logger](https://github.com/sarfaraz-kazi/weather-logger)** | Logs and lists weather entries through Gutenberg blocks and custom REST endpoints | PHP 8.1, Gutenberg, REST API |
 | **[Custom Image Gallery](https://github.com/sarfaraz-kazi/Custom-Image-Slider)** | Drag-and-drop galleries with a lightbox, lazy loading, swipe, and keyboard navigation | PHP, vanilla JavaScript |
 | **[Books Catalogue](https://github.com/sarfaraz-kazi/books-catalogue)** | Browses books from the Gutendex API, with filters and pagination | PHP, AJAX, external API |
+
+**Also worked on:** MyGo Cabs
 
 ## 🛠️ What I work with
 
